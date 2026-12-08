@@ -1,0 +1,102 @@
+[2026-12-02 22:11:13] ETL ENADE ANALYTICS: execução iniciada.
+[2026-12-02 22:11:13] EXTRACT: iniciando extração do OLTP.
+[2026-12-02 22:11:14] ERRO: Execution failed on sql '
+        SELECT
+            id_estudante,
+            nome_estudante,
+            curso,
+            id_questao,
+            numero_questao,
+            enunciado,
+            alternativa_correta,
+            assunto,
+            eixo_tematico,
+            id_tempo,
+            data_avaliacao,
+            alternativa_marcada,
+            acertou
+        FROM vw_resultado_respostas
+    ': 1054 (42S22): Unknown column 'nome_estudante' in 'field list'
+[2026-12-03 14:50:07] ETL ENADE ANALYTICS: execução iniciada.
+[2026-12-03 14:50:07] EXTRACT: iniciando extração do OLTP.
+[2026-12-03 14:50:07] ERRO: Execution failed on sql '
+        SELECT
+            id_estudante,
+            nome_estudante,
+            curso,
+            id_questao,
+            numero_questao,
+            enunciado,
+            alternativa_correta,
+            assunto,
+            eixo_tematico,
+            id_tempo,
+            data_avaliacao,
+            alternativa_marcada,
+            acertou
+        FROM vw_resultado_respostas
+    ': 1054 (42S22): Unknown column 'nome_estudante' in 'field list'
+[2026-12-03 15:18:38] ETL ENADE ANALYTICS: execução iniciada.
+[2026-12-03 15:18:38] EXTRACT: iniciando extração do OLTP.
+[2026-12-03 15:18:38] ERRO: Execution failed on sql '
+        SELECT
+            id_estudante,
+            nome_estudante,
+            curso,
+            id_questao,
+            numero_questao,
+            enunciado,
+            alternativa_correta,
+            assunto,
+            eixo_tematico,
+            id_tempo,
+            data_avaliacao,
+            alternativa_marcada,
+            acertou
+        FROM vw_resultado_respostas
+    ': 1054 (42S22): Unknown column 'nome_estudante' in 'field list'
+[2026-12-03 15:19:15] ETL ENADE ANALYTICS: execução iniciada.
+[2026-12-03 15:19:15] EXTRACT: iniciando extração do OLTP.
+[2026-12-03 15:19:15] ERRO: Execution failed on sql '
+        SELECT
+            id_estudante,
+            nome_estudante,
+            curso,
+            id_questao,
+            numero_questao,
+            enunciado,
+            alternativa_correta,
+            assunto,
+            eixo_tematico,
+            id_tempo,
+            data_avaliacao,
+            alternativa_marcada,
+            acertou
+        FROM vw_resultado_respostas
+    ': 1054 (42S22): Unknown column 'nome_estudante' in 'field list'
+[2026-12-03 15:22:47] ETL ENADE ANALYTICS: execução iniciada.
+[2026-12-03 15:22:47] EXTRACT: iniciando extração do OLTP.
+[2026-12-03 15:22:47] EXTRACT: 450 registros extraídos da visão vw_resultado_respostas.
+[2026-12-03 15:22:47] VALIDATION: iniciando validações.
+[2026-12-03 15:22:47] VALIDATION: dados íntegros, sem duplicidades e com 450 respostas.
+[2026-12-03 15:22:47] TRANSFORM: preparando dimensões e tabela fato.
+[2026-12-03 15:22:47] TRANSFORM: dimensões e fato preparados. Estudantes: 30; Questões: 15; Assuntos: 15; Datas: 1; Registros de fato: 450.
+[2026-12-03 15:22:47] LOAD: iniciando carga no Data Warehouse.
+[2026-12-03 15:22:47] ERRO: Parameters for query must be list or tuple.
+[2026-12-03 15:50:44] ETL ENADE ANALYTICS: execução iniciada.
+[2026-12-03 15:50:44] EXTRACT: iniciando extração do OLTP.
+[2026-12-03 15:50:45] EXTRACT: 450 registros extraídos da visão vw_resultado_respostas.
+[2026-12-03 15:50:45] VALIDATION: iniciando validações.
+[2026-12-03 15:50:45] VALIDATION: dados íntegros, sem duplicidades e com 450 respostas.
+[2026-12-03 15:50:45] TRANSFORM: preparando dimensões e tabela fato.
+[2026-12-03 15:50:45] TRANSFORM: dimensões e fato preparados. Estudantes: 30; Questões: 15; Assuntos: 15; Datas: 1; Registros de fato: 450.
+[2026-12-03 15:50:45] LOAD: iniciando carga no Data Warehouse.
+[2026-12-03 15:50:45] LOAD: carga concluída. 450 registros inseridos em fato_resposta.
+[2026-12-03 15:50:45] DW VALIDATION: conferindo carga do Data Warehouse.
+[2026-12-03 15:50:45] DW VALIDATION: dim_estudante contém 30 registros.
+[2026-12-03 15:50:45] DW VALIDATION: dim_questao contém 15 registros.
+[2026-12-03 15:50:45] DW VALIDATION: dim_assunto contém 15 registros.
+[2026-12-03 15:50:45] DW VALIDATION: dim_tempo contém 1 registros.
+[2026-12-03 15:50:45] DW VALIDATION: fato_resposta contém 450 registros.
+[2026-12-03 15:50:45] DW VALIDATION: 450 respostas; 299 acertos; taxa de acerto de 66.44%.
+[2026-12-03 15:50:45] ETL ENADE ANALYTICS: execução concluída em 0.53 segundos.
