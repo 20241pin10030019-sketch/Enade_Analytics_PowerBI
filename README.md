@@ -1,5 +1,7 @@
 # Enade Analytics — Business Intelligence
 
+# Autores: Kauan F. Molodowski, Leandro B. Prado, Lucas G. Zolrze, Luiz F. L. Teixeira & Nathan G. Cruz 
+
 Projeto acadêmico de Business Intelligence desenvolvido para a disciplina de **Business Intelligence**, do curso de **Gestão da Tecnologia da Informação**.
 
 O Enade Analytics tem como objetivo aplicar conceitos de integração, organização, análise e visualização de dados por meio da construção de uma solução de BI, utilizando como contexto o desempenho de estudantes em questões relacionadas à área de Tecnologia da Informação.
